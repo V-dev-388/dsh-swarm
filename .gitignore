@@ -1,0 +1,10 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Local cache & agent memory
+.DS_Store
+.dsh/
+*.log
+__pycache__/
+.pytest_cache/

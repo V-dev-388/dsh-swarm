@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-swarm
+      name: '@local/dsh-swarm'

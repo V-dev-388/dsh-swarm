@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Swarm",
+    "description": "Run several subagents on one task through a shared message board. A coordinator assigns work by name, members wake when a post mentions them, and the board keeps an ordered history you can read back.",
+    "detail": "docs/DETAIL.md"
+  }
+}

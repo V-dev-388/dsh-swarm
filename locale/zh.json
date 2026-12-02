@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Swarm",
+    "description": "通过共享消息板让多个子 Agent 协作完成一个任务。coordinator 按名字派工，成员在被 @ 提及时唤醒，消息板保留有序历史可随时回读。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
