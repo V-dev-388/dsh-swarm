@@ -92,6 +92,12 @@ Install directly in DSH **Plugins > Add plugin** with the Git spec:
 git+https://github.com/V-dev-388/dsh-swarm.git
 ```
 
+Or subscribe in **Plugins > Discover** (when Custom Plugin Indexes is enabled) using the format-1 index URL:
+
+```text
+https://raw.githubusercontent.com/V-dev-388/dsh-swarm/main/market.json
+```
+
 Or clone this repository and install it into your DSH profile by directory link:
 
 ```bash

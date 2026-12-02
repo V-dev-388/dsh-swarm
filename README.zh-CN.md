@@ -92,6 +92,12 @@ dsh-swarm/
 git+https://github.com/V-dev-388/dsh-swarm.git
 ```
 
+或在 **Plugins > Discover**（开启自定义插件索引后）订阅以下 `format: 1` 索引地址一键安装：
+
+```text
+https://raw.githubusercontent.com/V-dev-388/dsh-swarm/main/market.json
+```
+
 或克隆仓库后通过目录软链安装到你的 DSH profile：
 
 ```bash

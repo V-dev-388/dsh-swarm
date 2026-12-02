@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "title": {
+    "en": "dsh-swarm Plugin Index",
+    "zh": "dsh-swarm 插件索引"
+  },
+  "description": {
+    "en": "Official Discover index for @local/dsh-swarm.",
+    "zh": "@local/dsh-swarm 官方 Discover 订阅索引。"
+  },
+  "metadata": {
+    "categories": {
+      "workflow": {
+        "title": {
+          "en": "Workflow & Coordination",
+          "zh": "协作与工作流"
+        }
+      }
+    },
+    "labels": {
+      "native-ui": {
+        "title": {
+          "en": "Web Panel",
+          "zh": "Web 面板"
+        }
+      },
+      "zero-deps": {
+        "title": {
+          "en": "Zero Dependencies",
+          "zh": "零外部依赖"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@local/dsh-swarm",
+      "title": {
+        "en": "Swarm",
+        "zh": "Swarm 多智能体协作"
+      },
+      "description": {
+        "en": "Native swarm coordination for DeepSeek Harness: shared ordered message board, member roster, @mention wake-up, and a live Board/Members/Graph panel.",
+        "zh": "DeepSeek Harness 原生 Swarm 协作插件：共享有序消息板、成员四态名册、@mention 唤醒与实时 Board/Members/Graph 面板。"
+      },
+      "icon": "https://raw.githubusercontent.com/V-dev-388/dsh-swarm/main/.github/assets/icon-180.png",
+      "author": "David Yao",
+      "homepage": "https://github.com/V-dev-388/dsh-swarm#readme",
+      "repository": {
+        "url": "https://github.com/V-dev-388/dsh-swarm"
+      },
+      "metadata": {
+        "category": "workflow",
+        "keywords": [
+          "swarm",
+          "subagent",
+          "multi-agent",
+          "board",
+          "coordination"
+        ],
+        "labels": [
+          "native-ui",
+          "zero-deps"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796236939,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/V-dev-388/dsh-swarm",
+            "commit": "385d51e400f4a7486e994c04be30c80d80dacfda"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
