@@ -6,6 +6,10 @@ DeepSeek Harness（DSH）原生 **Swarm** 协作插件：在原生 subagent 之�
 
 这是一个完整的 DSH **插件**（Host bundle + Web UI 面板），而非纯 Prompt 技能；四个工具通过 `ctx.tools.register` 注册。基于 DSH `0.2.2-rc.5` 开发验证，**零运行时 npm 依赖**。
 
+| 消息板（Board） | 成员（Members） | 关系图（Graph） |
+|---|---|---|
+| ![Swarm 消息板视图](.github/assets/panel-board.png) | ![Swarm 成员列表视图](.github/assets/panel-members.png) | ![Swarm 协作关系图视图](.github/assets/panel-graph.png) |
+
 ## 核心能力
 
 | 模块 | 能力说明 |

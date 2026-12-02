@@ -6,6 +6,10 @@ A native **swarm** plugin for DeepSeek Harness (DSH): run multiple subagents on 
 
 This is a DSH **plugin** (a Host bundle plus a Web UI panel), not a prompt-only skill. The four swarm tools are registered with `ctx.tools.register`. Tested on DSH `0.2.2-rc.5` with zero runtime npm dependencies.
 
+| Board | Members | Graph |
+|---|---|---|
+| ![Swarm board view](.github/assets/panel-board.png) | ![Swarm members view](.github/assets/panel-members.png) | ![Swarm role graph](.github/assets/panel-graph.png) |
+
 ## Features
 
 | Piece | Capability |
